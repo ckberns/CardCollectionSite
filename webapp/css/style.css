@@ -1,0 +1,180 @@
+/* Mana Vault Theme */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background: radial-gradient(circle at top, #2d1b4d 0%, #130a24 100%);
+    background-color: #130a24; 
+    color: #e0e0e0; 
+    margin: 0; 
+    min-height: 100vh;
+}
+
+header { 
+    background: rgba(22, 22, 29, 0.9); 
+    padding: 25px; 
+    text-align: center; 
+    border-bottom: 3px solid #d4af37; 
+}
+
+h1 { 
+    color: #d4af37; 
+    margin: 0; 
+    letter-spacing: 3px; 
+    text-shadow: 2px 2px 4px #000; 
+    text-transform: uppercase;
+}
+
+nav { margin-top: 15px; }
+nav a { 
+    color: #d4af37; 
+    margin: 0 15px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+    transition: 0.3s;
+}
+nav a:hover { color: #f9e29c; text-shadow: 0 0 8px rgba(212, 175, 55, 0.6); }
+
+main { max-width: 1100px; margin: 20px auto; padding: 20px; }
+
+/* Introduction Article */
+article { 
+    background: rgba(45, 27, 77, 0.4); 
+    padding: 30px; 
+    margin-bottom: 40px; 
+    border-radius: 12px; 
+    border-left: 5px solid #d4af37; 
+    line-height: 1.8;
+}
+
+article h2 { color: #d4af37; margin-top: 0; text-transform: uppercase; }
+
+/* Keyword Highlighting */
+span { color: #ff4500; font-weight: bold; }
+.gold-label { color: #d4af37; font-weight: bold; }
+
+/* Aside */
+aside { 
+    margin-top: 25px; 
+    padding: 15px; 
+    background: rgba(0, 0, 0, 0.3); 
+    border-radius: 5px; 
+    font-style: italic;
+    color: #f9e29c;
+    border: 1px dashed rgba(212, 175, 55, 0.4);
+}
+
+/* Form & Fieldset */
+fieldset { 
+    border: 1px solid #d4af37; 
+    border-radius: 8px; 
+    padding: 25px; 
+    margin-bottom: 40px; 
+    background: rgba(26, 26, 46, 0.6); 
+}
+
+legend { color: #d4af37; padding: 0 10px; font-weight: bold; text-transform: uppercase; }
+
+label { display: block; margin-bottom: 8px; color: #f9e29c; font-weight: bold; }
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"],
+select { 
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 20px;
+    background: #0d0d12; 
+    border: 1px solid #4a307d; 
+    color: white; 
+    border-radius: 4px; 
+    box-sizing: border-box; 
+    transition: 0.3s;
+}
+
+input:focus { border-color: #d4af37; outline: none; background: #161621; }
+
+input[type="submit"] { 
+    background: #d4af37; 
+    color: black; 
+    border: none; 
+    padding: 12px 25px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    border-radius: 4px; 
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover { background: #f9e29c; transform: scale(1.05); }
+
+/* Gallery Styling */
+.gallery { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+    gap: 30px; 
+}
+
+.card-box { 
+    background: rgba(30, 30, 50, 0.8); 
+    padding: 15px; 
+    border: 1px solid #4a307d; 
+    border-radius: 10px; 
+    text-align: center; 
+    transition: 0.4s; 
+}
+
+.card-box:hover { 
+    border-color: #d4af37; 
+    transform: translateY(-8px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.2); 
+}
+
+.card-box img { 
+    width: 100%; 
+    border-radius: 8px; 
+    margin-bottom: 15px; 
+}
+
+.card-box h3 { margin: 10px 0; font-size: 1.1em; color: #fff; }
+
+/* Details Page */
+.details-flex { display: flex; gap: 50px; align-items: flex-start; flex-wrap: wrap; margin-top: 20px; }
+
+.detail-img { 
+    width: 100%; 
+    max-width: 350px; 
+    border-radius: 15px; 
+    border: 3px solid #d4af37; 
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.info-panel { flex: 1; min-width: 300px; background: rgba(30, 30, 50, 0.6); padding: 25px; border-radius: 10px; border: 1px solid #4a307d; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { text-align: left; padding: 15px; border: 1px solid #4a307d; }
+th { background: #d4af37; color: black; text-transform: uppercase; }
+
+.price { color: #f9e29c; font-size: 1.6em; font-weight: bold; }
+
+/* Admin/Delete Button */
+.admin-actions { margin-top: 30px; }
+.delete-btn { 
+    background: #8b0000; 
+    color: white; 
+    padding: 12px 20px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    border-radius: 4px; 
+    display: inline-block;
+    transition: 0.3s;
+}
+.delete-btn:hover { background: #ff0000; box-shadow: 0 0 10px rgba(255, 0, 0, 0.4); }
+
+footer { 
+    text-align: center; 
+    padding: 40px; 
+    color: #777; 
+    border-top: 1px solid #4a307d; 
+    margin-top: 60px; 
+    font-size: 0.9em; 
+}
